@@ -27,7 +27,7 @@
 | Kazuki Nakamae | Genome Editing Innovation Center, Hiroshima University, Japan | [LinkedIn](https://www.linkedin.com/in/kazuki-nakamae-382681166/) |
 | Kozo Nishida | Tokyo University of Agriculture and Technology (TUAT), Japan | [LinkedIn](https://www.linkedin.com/in/kozonishida/) |
 | Lucas Feriau | PENQE inc, Japan |  |
-| Manabu Ishii | Genome Analytics Japan Inc. Japan | [LinkedIn](https://www.linkedin.com/in/manabu-ishii-022834153/) |
+| Manabu Ishii | Genome Analytics Japan Inc., Japan | [LinkedIn](https://www.linkedin.com/in/manabu-ishii-022834153/) |
 | Mark Streer | SciBite (Elsevier, Ltd.), Cambridge, UK | [LinkedIn](https://www.linkedin.com/in/markstreer/) |
 | Maxat Kulmanov | King Abdullah University of Science and Technology (KAUST), Saudi Arabia | [LinkedIn](https://www.linkedin.com/in/coolmaksat/) |
 | Mayumi Kamada | Kitasato university, Japan |  |
