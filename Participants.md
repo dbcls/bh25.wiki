@@ -45,7 +45,7 @@
 | Tzung-Chien Hsieh | University Hospital Bonn (UKB) | Germany | [LinkedIn](https://www.linkedin.com/in/tzung-chien-hsieh-47434999/) |
 | Vincent Emonet | SIB Swiss Institute of Bioinformatics | Switzerland | [LinkedIn](https://www.linkedin.com/in/vincent-emonet/) |
 | Yoko Okabeppu | OKBP Inc. | Japan |  |
-| Yosuke Kawai | National Center for Global Health and Medicine (NCGM) | Japan | [WWW](https://scholar.google.co.jp/citations?user=Iu9AFEcAAAAJ) |
+| Yosuke Kawai | National Institute of Global Health and Medicine (NIGHM) | Japan | [WWW](https://scholar.google.co.jp/citations?user=Iu9AFEcAAAAJ) |
 | Yukiko Noda | PENQE Inc. | Japan |  |
 | Yuto Kunito | Hiroshima University | Japan |  |
 | **Organizers** |-------------|---------|---------|
