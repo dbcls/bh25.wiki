@@ -5,7 +5,7 @@
 | Achille Zappa | Soka University Hachioji – Glycan and Life System Integration Center (GaLSIC), Japan | [LinkedIn](https://www.linkedin.com/in/achille-zappa-6b24b921) , [www](https://www.soka.ac.jp/en/faculty-profiles/zappa-achille/) |
 | Airu Hayashi | Hiroshima University, Japan |  |
 | Akio Nagano | PENQE inc, Japan | [GitHub](https://github.com/penqe) |
-| Akira Kinjo | Anima Machina, G.K. Japan | [LinkedIn](https://www.linkedin.com/in/akirakinjo/) |
+| Akira Kinjo | Anima Machina, G.K., Japan | [LinkedIn](https://www.linkedin.com/in/akirakinjo/) |
 | Alexander Kanitz | University of Basel, Switzerland | [LinkedIn](https://www.linkedin.com/in/alexanderkanitz) |
 | Andra Waagmeester | Micelio BV / Amsterdam UMC, Netherlands |  [LinkedIn](https://www.linkedin.com/in/andra-waagmeester/) |
 | Anton Zhuravlev | PENQE inc, Japan |  |
