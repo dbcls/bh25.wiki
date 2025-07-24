@@ -1,7 +1,7 @@
 ## BioHackathon 2025 Schedule *(subject to minor adjustments)*
 
 - **Sunday, 14th September**  
-  - **Opening Workshop at [WINK AICHI](https://www.winc-aichi.jp/en/)** (@?F)  
+  - **Opening Workshop at [WINK AICHI](https://www.winc-aichi.jp/en/)**  
     - 12:30 Registration opens  
     - 13:00–15:00 Warm-up session  
       - Talks on essential information  
