@@ -2,7 +2,7 @@
 
 | Name | Affiliation | Website |
 |------|-------------|----|
-| Achille Zappa | Soka University Hachioji – Glycan and Life System Integration Center (GaLSIC), Japan | [LinkedIn](https://www.linkedin.com/in/achille-zappa-ph-d-6b24b921/) , [www](https://www.soka.ac.jp/en/faculty-profiles/zappa-achille/) |
+| Achille Zappa | Soka University Hachioji – Glycan and Life System Integration Center (GaLSIC), Japan | [LinkedIn](https://www.linkedin.com/in/achille-zappa-ph-d-6b24b921/) |
 | Airu Hayashi | Hiroshima University, Japan |  |
 | Akio Nagano | PENQE inc, Japan | [GitHub](https://github.com/penqe) |
 | Akira Kinjo | Anima Machina, G.K., Japan | [LinkedIn](https://www.linkedin.com/in/akirakinjo/) |
