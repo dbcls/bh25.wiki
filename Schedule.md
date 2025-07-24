@@ -15,7 +15,7 @@
     - 09:00–13:00 Hackathon session  
     - 13:00–14:00 Lunch *(on your own)*  
     - 14:00–18:00 Hackathon session  
-    - 18:00–20:00 Dinner *(TBC)*
+    - 18:00–20:00 Dinner *(TBD)*
 
 - **Friday, 19th September**  
   - **Hackathon and Writethon**  
@@ -23,7 +23,7 @@
     - 09:00–13:00 Hackathon session  
     - 13:00–14:00 Lunch *(on your own)*  
     - 14:00–18:00 Writethon session  
-    - 18:00–20:00 Dinner *(TBC)*  
+    - 18:00–20:00 Dinner *(TBD)*  
 
 - **Saturday, 20th September**  
   - **Final Wrap-up & Departure**  
