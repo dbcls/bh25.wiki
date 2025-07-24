@@ -7,7 +7,7 @@
       - Talks on essential information  
       - (Details to be confirmed)  
     - 16:00 Depart for the BioHackathon venue by chartered bus  
-    - 19:00 Dinner *(TBC)*
+    - 19:00 Dinner *(TBD)*
 
 - **Monday, 15th – Thursday, 18th September**  
   - **Hackathon**  
