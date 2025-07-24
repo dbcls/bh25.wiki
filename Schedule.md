@@ -4,9 +4,9 @@
   - **Opening Workshop at [WINK AICHI](https://www.winc-aichi.jp/en/)**  
     - 12:30 Registration opens  
     - 13:00–15:00 Warm-up session  
-      - Talks on essential information  
-      - (Details to be confirmed)  
+      - Introduction and selected talks (details to be confirmed)  
     - 16:00 Depart for the BioHackathon venue by chartered bus  
+    - Arrive at [VISON](https://vison.jp/) around 18:00  
     - 19:00 Dinner *(TBD)*
 
 - **Monday, 15th – Thursday, 18th September**  
@@ -30,10 +30,10 @@
     - 09:00–12:00 Wrap-up session  
     - **Departure options:**  
       - **Option A:**  
-        - 12:30 Depart from the venue by bus  
-        - Stopover at *Ise Grand Shrine* and *Okage Yokocho* for lunch and sightseeing (~2.5 hours)  
+        - 12:30 Depart from the venue by chartered bus  
+        - Stopover at [Okage Yokocho](https://okageyokocho.com/main/en_okage/) for lunch and [Ise Grand Shrine](https://www.isejingu.or.jp/en/) for sightseeing (~2.5 hours)  
         - 15:30 Depart for Nagoya Station  
         - Arrive at Nagoya Station around 17:30  
       - **Option B:**  
-        - 13:00 Depart directly from the venue to Nagoya Station  
+        - 13:00 Depart from the venue by chartered bus directly goes to the Nagoya Station  
         - Arrive at Nagoya Station around 15:00  
