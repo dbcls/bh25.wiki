@@ -25,7 +25,7 @@
 | Jose Emilio Labra Gayo | University of Oviedo | Spain | [WWW](https://labra.weso.es/) |
 | Julia Koblitz | Leibniz-Institute DSMZ-German Collection of Microorganisms and Cell Cultures (DSMZ) | Germany | [LinkedIn](https://www.linkedin.com/in/julia-koblitz-529281148) |
 | Kazuki Nakamae | Genome Editing Innovation Center, Hiroshima University | Japan | [LinkedIn](https://www.linkedin.com/in/kazuki-nakamae-382681166/) |
-| Kozo Nishida | Tokyo University of Agriculture and Technology (TUAT) | Japan | [LinkedIn](https://www.linkedin.com/in/kozonishida/) |
+| Kozo Nishida | RIKEN Center for Biosystems Dynamics Research (BDR) | Japan | [LinkedIn](https://www.linkedin.com/in/kozonishida/) |
 | Lucas Feriau | PENQE Inc. | Japan |  |
 | Manabu Ishii | Genome Analytics Japan Inc. | Japan | [LinkedIn](https://www.linkedin.com/in/manabu-ishii-022834153/) |
 | Mark Streer | SciBite (Elsevier, Ltd.), Cambridge | UK | [LinkedIn](https://www.linkedin.com/in/markstreer/) |
