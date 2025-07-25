@@ -7,14 +7,14 @@
 | Akio Nagano | PENQE Inc. | Japan | [GitHub](https://github.com/penqe) |
 | Akira Kinjo | Anima Machina, G.K. | Japan | [LinkedIn](https://www.linkedin.com/in/akirakinjo/) |
 | Alexander Kanitz | University of Basel | Switzerland | [LinkedIn](https://www.linkedin.com/in/alexanderkanitz) |
-| Andra Waagmeester | Micelio BV / Amsterdam UMC | Netherlands |  [LinkedIn](https://www.linkedin.com/in/andra-waagmeester/) |
+| Andra Waagmeester | Amsterdam UMC | Netherlands |  [LinkedIn](https://www.linkedin.com/in/andra-waagmeester/) |
 | Anton Zhuravlev | PENQE Inc. | Japan |  |
 | Chang Sun | Institute of Data Science, Maastricht University | Netherlands | [LinkedIn](https://www.linkedin.com/in/chang-sun-maastricht/) |
-| Chunlei Wu | Scripps Research | USA | [LinkedIn](https://www.linkedin.com/in/chunleiwu/) |
-| Claudius Nanjo | Medontology | USA | [LinkedIn](https://www.linkedin.com/in/claudenanjo/) |
+| Chunlei Wu | The Scripps Research Institute (Scripps Research) | USA | [LinkedIn](https://www.linkedin.com/in/chunleiwu/) |
+| Claudius Nanjo | University of Utah | USA | [LinkedIn](https://www.linkedin.com/in/claudenanjo/) |
 | Daisuke Satoh | Kamonohashi Inc. | Japan | [GitHub](https://github.com/kamonohashi-inc) |
 | David Steinberg | Camber Cloud | USA | [LinkedIn](https://linkedin.com/in/david4096) |
-| Erick Antezana | UN International Computing Centre (UNICC) | Spain | [LinkedIn](https://es.linkedin.com/in/erickantezana) |
+| Erick Antezana | United Nations - International Computing Center (UNICC) | Spain | [LinkedIn](https://es.linkedin.com/in/erickantezana) |
 | Evan Bolton | National Center for Biotechnology Information (NCBI) | USA | [LinkedIn](https://www.linkedin.com/in/pubchem) |
 | Gos Micklem | University of Cambridge, UK/DBCLS | Japan | [LinkedIn](https://www.linkedin.com/in/gosmicklem) |
 | Hidemasa Bono | Hiroshima University | Japan | [GitHub](https://github.com/bonohu) |
