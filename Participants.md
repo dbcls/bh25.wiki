@@ -32,7 +32,7 @@
 | Maxat Kulmanov | King Abdullah University of Science and Technology (KAUST) | Saudi Arabia | [LinkedIn](https://www.linkedin.com/in/coolmaksat/) |
 | Mayumi Kamada | Kitasato University | Japan |  |
 | Michel Dumontier | Maastricht University | Netherlands | [LinkedIn](https://www.linkedin.com/in/dumontier/) |
-| Naohisa Goto | Bioinformatics Center, Research Institute for Microbial Diseases, Osaka University | Japan | [LinkedIn](https://www.linkedin.com/in/ngoto/) |
+| Naohisa Goto | RIMD, The University of Osaka | Japan | [LinkedIn](https://www.linkedin.com/in/ngoto/) |
 | Núria Queralt Rosinach | Leiden University Medical Center (LUMC) | Netherlands | [LinkedIn](https://www.linkedin.com/in/nqueralt/) |
 | Orion Buske | PhenoTips | Canada | [LinkedIn](https://www.linkedin.com/in/orion-buske/) |
 | Pavel Nikonorov | GENXT LTD (GENXT) | UK | [LinkedIn](https://www.linkedin.com/in/pavelnikonorov/) | 
