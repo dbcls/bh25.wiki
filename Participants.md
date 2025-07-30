@@ -55,7 +55,7 @@
 | Pitiporn Noisagul | Center of Multidisciplinary Technology for Advanced Medicine (CMUTEAM) | Thailand | [LinkedIn](https://www.linkedin.com/in/pitiporn-noisagul-b55280324) |
 | Renato Caminha Juacaba Neto | European Bioinformatics Institute (EMBL-EBI) | UK | [LinkedIn](https://www.linkedin.com/in/renatocjn) |
 | Robert Hoehndorf | KAUST | Saudi Arabia | [WWW](https://cemse.kaust.edu.sa/profiles/robert-hoehndorf) |
-| Russell Young Neches | Institute for Chemical Research, Kyoto University | Japan | [www](https://vort.org)
+| Russell Young Neches | Institute for Chemical Research, Kyoto University | Japan | [WWW](https://vort.org)
 | Ryo Mameda | Hiroshima University | Japan |  |
 | Ryo Nozu | Hiroshima University | Japan | [researchmap](https://researchmap.jp/rnz22?lang=en) |
 | Salvatore Cosentino | Center for Cancer Immunotherapy and Immunology | Japan | [LinkedIn](https://www.linkedin.com/in/salvatorecosentino81) |
