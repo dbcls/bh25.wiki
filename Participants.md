@@ -9,7 +9,7 @@
 | Alexander Kanitz | University of Basel | Switzerland | [LinkedIn](https://www.linkedin.com/in/alexanderkanitz) |
 | Andra Waagmeester | Amsterdam UMC | Netherlands |  [LinkedIn](https://www.linkedin.com/in/andra-waagmeester/) |
 | Anton Zhuravlev | PENQE Inc. | Japan |  |
-| Apiwat Sangphukieo | Center of Multidisciplinary Technology for Advanced Medicine (CMUTEAM) | Thailand | [LinkedIn](https://www.linkedin.com/in/apiwat-sangphukieo |
+| Apiwat Sangphukieo | Center of Multidisciplinary Technology for Advanced Medicine (CMUTEAM) | Thailand | [LinkedIn](https://www.linkedin.com/in/apiwat-angphukieo) |
 | Chang Sun | Institute of Data Science, Maastricht University | Netherlands | [LinkedIn](https://www.linkedin.com/in/chang-sun-maastricht/) |
 | Chunlei Wu | The Scripps Research Institute (Scripps Research) | USA | [LinkedIn](https://www.linkedin.com/in/chunleiwu/) |
 | Chiharu Fujita | Hiroshima University | Japan |  |
