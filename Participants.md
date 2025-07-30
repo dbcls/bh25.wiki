@@ -61,12 +61,17 @@
 | Salvatore Cosentino | Center for Cancer Immunotherapy and Immunology | Japan | [LinkedIn](https://www.linkedin.com/in/salvatorecosentino81) |
 | Satoshi Tanaka | Trans-IT | Japan | [Github](https://github.com/satstnka) |
 | Satoshi Onoda | YOHAK | Japan |[Github](https://github.com/satstnka) |
-| Shoichiro Takahashi | Trinet Corporation | Japan |  [LinkedIn](https://www.linkedin.com/in/shoichiro-takahashi-955954174/) |
+| Shin-ichiro Tago | Fujitsu Limited (Fujitsu) ) Japan | [LinkedIn](www.linkedin.com/in/真一郎-多湖-b3a431279) |
+| Shoichiro Takahashi | Trinet Corporation | Japan | [LinkedIn](https://www.linkedin.com/in/shoichiro-takahashi-955954174/) |
+| Shuhua Xu | Fudan University, Shanghai | China | [LinkedIn](https://www.linkedin.com/in/xu-shuhua-7260a636/) |
+| Sora Yonezawa | Hiroshima University | Japan | [LinkedIn](https://www.linkedin.com/in/sora-yonezawa-117752197/) |
 | Toyoyuki Takada | RIKEN BioResource Research Center (RIKEN BRC) | Japan |  |
 | Tzung-Chien Hsieh | University Hospital Bonn (UKB) | Germany | [LinkedIn](https://www.linkedin.com/in/tzung-chien-hsieh-47434999/) |
 | Vincent Emonet | SIB Swiss Institute of Bioinformatics | Switzerland | [LinkedIn](https://www.linkedin.com/in/vincent-emonet/) |
 | Yoko Okabeppu | OKBP Inc. | Japan |  |
 | Yosuke Kawai | National Institute of Global Health and Medicine (NIGHM) | Japan | [WWW](https://scholar.google.co.jp/citations?user=Iu9AFEcAAAAJ) |
+| Yuichiro Hara | Kitasato University School of Frontier Engineering | Japan |  |
+| Yuka Tateisi | Department of NBDC Program, JST (NBDC) | Japan |  |
 | Yukiko Noda | PENQE Inc. | Japan |  |
 | Yuto Kunito | Hiroshima University | Japan |  |
 | **Organizers** |-------------|---------|---------|
