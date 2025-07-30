@@ -11,9 +11,9 @@
 | Anton Zhuravlev | PENQE Inc. | Japan |  |
 | Apiwat Sangphukieo | Center of Multidisciplinary Technology for Advanced Medicine (CMUTEAM) | Thailand | [LinkedIn](https://www.linkedin.com/in/apiwat-sangphukieo) |
 | Chang Sun | Institute of Data Science, Maastricht University | Netherlands | [LinkedIn](https://www.linkedin.com/in/chang-sun-maastricht/) |
-| Chunlei Wu | The Scripps Research Institute (Scripps Research) | USA | [LinkedIn](https://www.linkedin.com/in/chunleiwu/) |
 | Chiharu Fujita | Hiroshima University | Japan |  |
 | Chihiro Higuchi | National Institutes of Biomedical Innovation, Health and Nutrition (NIBN) | Japan |
+| Chunlei Wu | The Scripps Research Institute (Scripps Research) | USA | [LinkedIn](https://www.linkedin.com/in/chunleiwu/) |
 | Claudius Nanjo | University of Utah | USA | [LinkedIn](https://www.linkedin.com/in/claudenanjo/) |
 | Daisuke Satoh | Kamonohashi Inc. | Japan | [GitHub](https://github.com/kamonohashi-inc) |
 | David Steinberg | Camber Cloud | USA | [LinkedIn](https://linkedin.com/in/david4096) |
