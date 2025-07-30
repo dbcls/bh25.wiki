@@ -9,37 +9,58 @@
 | Alexander Kanitz | University of Basel | Switzerland | [LinkedIn](https://www.linkedin.com/in/alexanderkanitz) |
 | Andra Waagmeester | Amsterdam UMC | Netherlands |  [LinkedIn](https://www.linkedin.com/in/andra-waagmeester/) |
 | Anton Zhuravlev | PENQE Inc. | Japan |  |
+| Apiwat Sangphukieo | Center of Multidisciplinary Technology for Advanced Medicine (CMUTEAM) | Thailand | [LinkedIn](https://www.linkedin.com/in/apiwat-sangphukieo |
 | Chang Sun | Institute of Data Science, Maastricht University | Netherlands | [LinkedIn](https://www.linkedin.com/in/chang-sun-maastricht/) |
 | Chunlei Wu | The Scripps Research Institute (Scripps Research) | USA | [LinkedIn](https://www.linkedin.com/in/chunleiwu/) |
+| Chiharu Fujita | Hiroshima University | Japan |  |
+| Chihiro Higuchi | National Institutes of Biomedical Innovation, Health and Nutrition (NIBN) | Japan |
 | Claudius Nanjo | University of Utah | USA | [LinkedIn](https://www.linkedin.com/in/claudenanjo/) |
 | Daisuke Satoh | Kamonohashi Inc. | Japan | [GitHub](https://github.com/kamonohashi-inc) |
 | David Steinberg | Camber Cloud | USA | [LinkedIn](https://linkedin.com/in/david4096) |
+| Dorothy DeMore Ellis | RIKEN Center for Integrative Medical Sciences (RIKEN IMS) | Japan | [GitHub](https://github.com/ellisdoro) |
 | Erick Antezana | United Nations - International Computing Center (UNICC) | Spain | [LinkedIn](https://es.linkedin.com/in/erickantezana) |
 | Evan Bolton | National Center for Biotechnology Information (NCBI) | USA | [LinkedIn](https://www.linkedin.com/in/pubchem) |
 | Gos Micklem | University of Cambridge, UK/DBCLS | Japan | [LinkedIn](https://www.linkedin.com/in/gosmicklem) |
 | Hidemasa Bono | Hiroshima University | Japan | [GitHub](https://github.com/bonohu) |
 | Hikaru Gyoji | PENQE Inc. | Japan |  |
+| Hiromi Kanegae | National Agriculture and Food Research Organization (NARO) | Japan | [GitHub](https://github.com/hkanegae) |
 | Hiroyuki Mishima | Nagasaki University | Japan | [researchmap](https://researchmap.jp/misshie?lang=en) |
 | Hyeokjin Kwon | University of Potsdam | Germany | [LinkedIn](https://www.linkedin.com/in/hyeokjin/) |
+| Issaku Yamada | The Noguchi Institute | Japan | [LinkedIn](https://www.linkedin.com/in/IssakuYamada/) |
 | Javier Millan Acosta | Maastricht University | Netherlands | [LinkedIn](https://www.linkedin.com/in/javier-millanacosta/) |
 | Jose Emilio Labra Gayo | University of Oviedo | Spain | [WWW](https://labra.weso.es/) |
 | Julia Koblitz | Leibniz-Institute DSMZ-German Collection of Microorganisms and Cell Cultures (DSMZ) | Germany | [LinkedIn](https://www.linkedin.com/in/julia-koblitz-529281148) |
 | Kazuki Nakamae | Genome Editing Innovation Center, Hiroshima University | Japan | [LinkedIn](https://www.linkedin.com/in/kazuki-nakamae-382681166/) |
+| Kazutoyo Osoegawa | Stanford Blood Center | USA | [LinkedIn](https://www.linkedin.com/in/kazuosoegawa/) |
+| Kotaro Uchida | Hiroshima University | Japan | [GitHub](https://github.com/uchida470) |
 | Kozo Nishida | RIKEN Center for Biosystems Dynamics Research (BDR) | Japan | [LinkedIn](https://www.linkedin.com/in/kozonishida/) |
+| Kyosuke Yoshikuni | Hiroshima University | Japan |  |
 | Lucas Feriau | PENQE Inc. | Japan |  |
 | Manabu Ishii | Genome Analytics Japan Inc. | Japan | [LinkedIn](https://www.linkedin.com/in/manabu-ishii-022834153/) |
 | Mark Streer | SciBite (Elsevier, Ltd.), Cambridge | UK | [LinkedIn](https://www.linkedin.com/in/markstreer/) |
+| Masaaki Matsubara | The Noguchi Institute | Japan | [GitHub](https://gitlab.com/glycoinfo/molwurcs) |
 | Maxat Kulmanov | King Abdullah University of Science and Technology (KAUST) | Saudi Arabia | [LinkedIn](https://www.linkedin.com/in/coolmaksat/) |
 | Mayumi Kamada | Kitasato University | Japan |  |
 | Michel Dumontier | Maastricht University | Netherlands | [LinkedIn](https://www.linkedin.com/in/dumontier/) |
+| Miguel Mazumder | Glycan and Life Systems Integration Center (GaLSIC), Soka University | Japan | [LinkedIn](https://www.linkedin.com/in/miguel-mazumder-0837621a8/) |
+| Mohammed Shafiul Mustak Banglapura | Mangalore University | INDIA | [LinkedIn](https://www.linkedin.com/in/mustak-ms-84730b7b/) |
 | Naohisa Goto | RIMD, The University of Osaka | Japan | [LinkedIn](https://www.linkedin.com/in/ngoto/) |
+| Naoya Yoshikuwa | Database Center for Life Science (DBCLS) | Japan |  |
+| Naoya Oec | Dogrun Inc | Japan |  |
+| Nattawet Sriwichai | Center of Multidisciplinary Technology for Advanced Medicine (CMUTEAM) | Thailand | [LinkedIn](https://www.linkedin.com/in/nattawet-sri) |
+| Nobutaka Mitsuhashi | Database Center for Life Science (DBCLS) | Japan |  |
 | Núria Queralt Rosinach | Leiden University Medical Center (LUMC) | Netherlands | [LinkedIn](https://www.linkedin.com/in/nqueralt/) |
 | Orion Buske | PhenoTips | Canada | [LinkedIn](https://www.linkedin.com/in/orion-buske/) |
 | Pavel Nikonorov | GENXT LTD (GENXT) | UK | [LinkedIn](https://www.linkedin.com/in/pavelnikonorov/) | 
+| Pitiporn Noisagul | Center of Multidisciplinary Technology for Advanced Medicine (CMUTEAM) | Thai | [LinkedIn](https://www.linkedin.com/in/pitiporn-noisagul-b55280324) |
 | Renato Caminha Juacaba Neto | European Bioinformatics Institute (EMBL-EBI) | UK | [LinkedIn](https://www.linkedin.com/in/renatocjn) |
 | Robert Hoehndorf | KAUST | Saudi Arabia | [WWW](https://cemse.kaust.edu.sa/profiles/robert-hoehndorf) |
+| Russell Young Neches | Institute for Chemical Research, Kyoto University | Japan | [www](https://vort.org)
 | Ryo Mameda | Hiroshima University | Japan |  |
+| Ryo Nozu | Hiroshima University | Japan | [researchmap](https://researchmap.jp/rnz22?lang=en) |
+| Salvatore Cosentino | Center for Cancer Immunotherapy and Immunology | Japan | [LinkedIn](https://www.linkedin.com/in/salvatorecosentino81) |
 | Satoshi Tanaka | Trans-IT | Japan | [Github](https://github.com/satstnka) |
+| Satoshi Onoda | YOHAK | Japan |[Github](https://github.com/satstnka) |
 | Shoichiro Takahashi | Trinet Corporation | Japan |  [LinkedIn](https://www.linkedin.com/in/shoichiro-takahashi-955954174/) |
 | Toyoyuki Takada | RIKEN BioResource Research Center (RIKEN BRC) | Japan |  |
 | Tzung-Chien Hsieh | University Hospital Bonn (UKB) | Germany | [LinkedIn](https://www.linkedin.com/in/tzung-chien-hsieh-47434999/) |
