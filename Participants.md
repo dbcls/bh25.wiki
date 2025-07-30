@@ -79,7 +79,6 @@
 | Keiko Sakuma | Database Center for Life Science (DBCLS) | Japan | |
 | Mari T. Minowa | Database Center for Life Science (DBCLS) | Japan | |
 | Masae Hosoda | Database Center for Life Science (DBCLS) | Japan | |
-| Nobutaka Mitsuhashi | Database Center for Life Science (DBCLS) | Japan | |
 | Shuichi Kawashima | Database Center for Life Science (DBCLS) | Japan | |
 | Shuya Ikeda | Database Center for Life Science (DBCLS) | Japan | |
 | Susumu Goto | Database Center for Life Science (DBCLS) | Japan | [LinkedIn](https://www.linkedin.com/in/susumu-goto) |
