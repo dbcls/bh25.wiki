@@ -28,7 +28,7 @@
 | Hyeokjin Kwon | University of Potsdam | Germany | [LinkedIn](https://www.linkedin.com/in/hyeokjin/) |
 | Issaku Yamada | The Noguchi Institute | Japan | [LinkedIn](https://www.linkedin.com/in/IssakuYamada/) |
 | Javier Millan Acosta | Maastricht University | Netherlands | [LinkedIn](https://www.linkedin.com/in/javier-millanacosta/) |
-| Jose Emilio Labra Gayo | University of Oviedo | Spain | [www](https://labra.weso.es/) |
+| Jose Emilio Labra Gayo | University of Oviedo | Spain | [WWW](https://labra.weso.es/) |
 | Julia Koblitz | Leibniz-Institute DSMZ-German Collection of Microorganisms and Cell Cultures (DSMZ) | Germany | [LinkedIn](https://www.linkedin.com/in/julia-koblitz-529281148) |
 | Kazuki Nakamae | Genome Editing Innovation Center, Hiroshima University | Japan | [LinkedIn](https://www.linkedin.com/in/kazuki-nakamae-382681166/) |
 | Kazutoyo Osoegawa | Stanford Blood Center | USA | [LinkedIn](https://www.linkedin.com/in/kazuosoegawa/) |
@@ -54,7 +54,7 @@
 | Pavel Nikonorov | GENXT LTD (GENXT) | UK | [LinkedIn](https://www.linkedin.com/in/pavelnikonorov/) | 
 | Pitiporn Noisagul | Center of Multidisciplinary Technology for Advanced Medicine (CMUTEAM) | Thailand | [LinkedIn](https://www.linkedin.com/in/pitiporn-noisagul-b55280324) |
 | Renato Caminha Juacaba Neto | European Bioinformatics Institute (EMBL-EBI) | UK | [LinkedIn](https://www.linkedin.com/in/renatocjn) |
-| Robert Hoehndorf | KAUST | Saudi Arabia | [www](https://cemse.kaust.edu.sa/profiles/robert-hoehndorf) |
+| Robert Hoehndorf | KAUST | Saudi Arabia | [WWW](https://cemse.kaust.edu.sa/profiles/robert-hoehndorf) |
 | Russell Young Neches | Institute for Chemical Research, Kyoto University | Japan | [www](https://vort.org)
 | Ryo Mameda | Hiroshima University | Japan |  |
 | Ryo Nozu | Hiroshima University | Japan | [researchmap](https://researchmap.jp/rnz22?lang=en) |
@@ -69,7 +69,7 @@
 | Tzung-Chien Hsieh | University Hospital Bonn (UKB) | Germany | [LinkedIn](https://www.linkedin.com/in/tzung-chien-hsieh-47434999/) |
 | Vincent Emonet | SIB Swiss Institute of Bioinformatics | Switzerland | [LinkedIn](https://www.linkedin.com/in/vincent-emonet/) |
 | Yoko Okabeppu | OKBP Inc. | Japan |  |
-| Yosuke Kawai | National Institute of Global Health and Medicine (NIGHM) | Japan | [www](https://scholar.google.co.jp/citations?user=Iu9AFEcAAAAJ) |
+| Yosuke Kawai | National Institute of Global Health and Medicine (NIGHM) | Japan | [WWW](https://scholar.google.co.jp/citations?user=Iu9AFEcAAAAJ) |
 | Yuichiro Hara | Kitasato University School of Frontier Engineering | Japan |  |
 | Yuka Tateisi | Department of NBDC Program, JST (NBDC) | Japan |  |
 | Yukiko Noda | PENQE Inc. | Japan |  |
