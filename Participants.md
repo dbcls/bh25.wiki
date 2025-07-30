@@ -52,7 +52,7 @@
 | Núria Queralt Rosinach | Leiden University Medical Center (LUMC) | Netherlands | [LinkedIn](https://www.linkedin.com/in/nqueralt/) |
 | Orion Buske | PhenoTips | Canada | [LinkedIn](https://www.linkedin.com/in/orion-buske/) |
 | Pavel Nikonorov | GENXT LTD (GENXT) | UK | [LinkedIn](https://www.linkedin.com/in/pavelnikonorov/) | 
-| Pitiporn Noisagul | Center of Multidisciplinary Technology for Advanced Medicine (CMUTEAM) | Thai | [LinkedIn](https://www.linkedin.com/in/pitiporn-noisagul-b55280324) |
+| Pitiporn Noisagul | Center of Multidisciplinary Technology for Advanced Medicine (CMUTEAM) | Thailand | [LinkedIn](https://www.linkedin.com/in/pitiporn-noisagul-b55280324) |
 | Renato Caminha Juacaba Neto | European Bioinformatics Institute (EMBL-EBI) | UK | [LinkedIn](https://www.linkedin.com/in/renatocjn) |
 | Robert Hoehndorf | KAUST | Saudi Arabia | [www](https://cemse.kaust.edu.sa/profiles/robert-hoehndorf) |
 | Russell Young Neches | Institute for Chemical Research, Kyoto University | Japan | [www](https://vort.org)
