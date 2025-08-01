@@ -14,7 +14,7 @@
 | Chiharu Fujita | Hiroshima University | Japan |  |
 | Chihiro Higuchi | National Institutes of Biomedical Innovation, Health and Nutrition (NIBN) | Japan |
 | Chunlei Wu | The Scripps Research Institute (Scripps Research) | USA | [LinkedIn](https://www.linkedin.com/in/chunleiwu/) |
-| Claudius Nanjo | University of Utah | USA | [LinkedIn](https://www.linkedin.com/in/claudenanjo/) |
+| Claude Karl Johannes Nanjo | University of Utah | USA | [LinkedIn](https://www.linkedin.com/in/claudenanjo/) |
 | Daisuke Satoh | Kamonohashi Inc. | Japan | [GitHub](https://github.com/kamonohashi-inc) |
 | David Steinberg | Camber Cloud | USA | [LinkedIn](https://linkedin.com/in/david4096) |
 | Dorothy DeMore Ellis | RIKEN Center for Integrative Medical Sciences (RIKEN IMS) | Japan | [GitHub](https://github.com/ellisdoro) |
