@@ -41,10 +41,11 @@
 | Manabu Ishii | Genome Analytics Japan Inc. | Japan | [LinkedIn](https://www.linkedin.com/in/manabu-ishii-022834153/) |
 | Mark Streer | SciBite (Elsevier, Ltd.), Cambridge | UK | [LinkedIn](https://www.linkedin.com/in/markstreer/) |
 | Masaaki Matsubara | The Noguchi Institute | Japan | [GitHub](https://gitlab.com/glycoinfo/molwurcs) |
+| Masao Nagasaki | Kyushu University (KU) | Japan |[WWW](https://nagasakilab.csml.org/en/) |
 | Maxat Kulmanov | King Abdullah University of Science and Technology (KAUST) | Saudi Arabia | [LinkedIn](https://www.linkedin.com/in/coolmaksat/) |
 | Mayumi Kamada | Kitasato University | Japan |  |
 | Michel Dumontier | Maastricht University | Netherlands | [LinkedIn](https://www.linkedin.com/in/dumontier/) |
-| Miguel Mazumder | Glycan and Life Systems Integration Center (GaLSIC), Soka University | Japan | [LinkedIn](https://www.linkedin.com/in/miguel-mazumder-0837621a8/) |
+| Miguel Mazumder | Glycan and Life Systems Integration Center (GaLSIC), Soka University | Japan | [LinkedIn](https://www.linkedin.com/in/miguel-mazumder-0837621a8/) | Kyushu University (KU) | Japan | https://researchmap.jp/m.nagasaki?lang=en
 | Mohammed Shafiul Mustak Banglapura | Mangalore University | INDIA | [LinkedIn](https://www.linkedin.com/in/mustak-ms-84730b7b/) |
 | Naohisa Goto | RIMD, The University of Osaka | Japan | [LinkedIn](https://www.linkedin.com/in/ngoto/) |
 | Naoya Yoshikuwa | Database Center for Life Science (DBCLS) | Japan |  |
