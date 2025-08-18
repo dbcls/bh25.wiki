@@ -89,7 +89,7 @@
 | Yuichiro Hara | Kitasato University School of Frontier Engineering | Japan |  |
 | Yuka Tateisi | Department of NBDC Program, JST (NBDC) | Japan |  |
 | Yukiko Noda | PENQE Inc. | Japan |  |
-| - <s>Yuto Kunito | Hiroshima University | Japan</s> |  |
+| - <s>Yuto Kunito</s> | - <s>Hiroshima University</s> | - <s>Japan</s> |  |
 | Zeynep Bilge Savaseri | ETH Zürich | Switzerland | [LinkedIn](https://www.linkedin.com/in/zeynep-savaseri-9653b92aa/) |
 | Zixuan Li | Xi'an Jiaotong University | China |  |
 | **Organizers** |-------------|---------|---------|
