@@ -10,7 +10,9 @@
 | Andra Waagmeester | Amsterdam UMC | Netherlands |  [LinkedIn](https://www.linkedin.com/in/andra-waagmeester/) |
 | Anton Zhuravlev | PENQE Inc. | Japan |  |
 | Apiwat Sangphukieo | Center of Multidisciplinary Technology for Advanced Medicine (CMUTEAM) | Thailand | [LinkedIn](https://www.linkedin.com/in/apiwat-sangphukieo) |
+| Atsuko Yamaguchi| Tokyo City University (TCU) | Japan |  |
 | Chang Sun | Institute of Data Science, Maastricht University | Netherlands | [LinkedIn](https://www.linkedin.com/in/chang-sun-maastricht/) |
+| Chatarin Wangsanuwat | Faculty of Medicine Siriraj Hospital, Mahidol University | Thailand | [LinkedIn](https://www.linkedin.com/in/cwangsanuwat/) |
 | Chiharu Fujita | Hiroshima University | Japan |  |
 | Chihiro Higuchi | National Institutes of Biomedical Innovation, Health and Nutrition (NIBN) | Japan |
 | Chunlei Wu | The Scripps Research Institute (Scripps Research) | USA | [LinkedIn](https://www.linkedin.com/in/chunleiwu/) |
@@ -22,6 +24,7 @@
 | Erick Antezana | United Nations - International Computing Center (UNICC) | Spain | [LinkedIn](https://es.linkedin.com/in/erickantezana) |
 | Evan Bolton | National Center for Biotechnology Information (NCBI) | USA | [LinkedIn](https://www.linkedin.com/in/pubchem) |
 | Gos Micklem | University of Cambridge, UK/DBCLS | Japan | [LinkedIn](https://www.linkedin.com/in/gosmicklem) |
+| Haruma Abe | Tokyo City University | Japan |   |
 | Hidemasa Bono | Hiroshima University | Japan | [GitHub](https://github.com/bonohu) |
 | Hikaru Gyoji | PENQE Inc. | Japan |  |
 | Hiromi Kanegae | National Agriculture and Food Research Organization (NARO) | Japan | [GitHub](https://github.com/hkanegae) |
@@ -59,6 +62,7 @@
 | Pengyu Zhang | Xi'an Jiaotong University | China |  |
 | Pitiporn Noisagul | Center of Multidisciplinary Technology for Advanced Medicine (CMUTEAM) | Thailand | [LinkedIn](https://www.linkedin.com/in/pitiporn-noisagul-b55280324) |
 | Priscilla Joanne | University of Tokyo | Japan | [LinkedIn](https://www.linkedin.com/in/priscilla-joanne-814521220) |
+| Pumipat Tongyoo | Kasetsart University | Thailand | [LinkedIn](https://www.linkedin.com/in/pumipat-tongyoo-b8b2528a) |
 | Raul Nicolas Mateos | National Cancer Center Research Institute | Japan | [LinkedIn](https://www.linkedin.com/in/ra%C3%BAl-nicol%C3%A1s-mateos-phd-720a5657/) |
 | Renato Caminha Juacaba Neto | European Bioinformatics Institute (EMBL-EBI) | UK | [LinkedIn](https://www.linkedin.com/in/renatocjn) |
 | Robert Hoehndorf | KAUST | Saudi Arabia | [WWW](https://cemse.kaust.edu.sa/profiles/robert-hoehndorf) |
@@ -75,6 +79,7 @@
 | Sora Yonezawa | Hiroshima University | Japan | [LinkedIn](https://www.linkedin.com/in/sora-yonezawa-117752197/) |
 | Takeru Nakazato | National Institute of Technology and Evaluation (NITE) | Japan | [LinkedIn](https://www.linkedin.com/in/takeru-nakazato-79b60019/) |
 | Tatsuya Kushida | RIKEN BioResource Research Center (RIKEN BRC) | Japan | [LinkedIn](https://www.linkedin.com/in/tatsuya-kushida-482835184/) |
+| Teppei Okazaki | Tokyo City University | Japan |  |
 | Toyoyuki Takada | RIKEN BioResource Research Center (RIKEN BRC) | Japan |  |
 | Tzung-Chien Hsieh | University Hospital Bonn (UKB) | Germany | [LinkedIn](https://www.linkedin.com/in/tzung-chien-hsieh-47434999/) |
 | Vincent Emonet | SIB Swiss Institute of Bioinformatics | Switzerland | [LinkedIn](https://www.linkedin.com/in/vincent-emonet/) |
