@@ -39,7 +39,7 @@
 | Kazutoyo Osoegawa | Stanford Blood Center | USA | [LinkedIn](https://www.linkedin.com/in/kazuosoegawa/) |
 | Kotaro Uchida | Hiroshima University | Japan | [GitHub](https://github.com/uchida470) |
 | Kozo Nishida | RIKEN Center for Biosystems Dynamics Research (BDR) | Japan | [LinkedIn](https://www.linkedin.com/in/kozonishida/) |
-| Kyosuke Yoshikuni | Hiroshima University | Japan |  |
+| - <s>Kyosuke Yoshikuni</s> | - <s>Hiroshima University</s> | - <s>Japan</s> |  |
 | Lucas Feriau | PENQE Inc. | Japan |  |
 | Manabu Ishii | Genome Analytics Japan Inc. | Japan | [LinkedIn](https://www.linkedin.com/in/manabu-ishii-022834153/) |
 | Mark Streer | SciBite (Elsevier, Ltd.), Cambridge | UK | [LinkedIn](https://www.linkedin.com/in/markstreer/) |
