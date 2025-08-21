@@ -58,7 +58,7 @@
 | Nobutaka Mitsuhashi | Database Center for Life Science (DBCLS) | Japan |  |
 | Núria Queralt Rosinach | Leiden University Medical Center (LUMC) | Netherlands | [LinkedIn](https://www.linkedin.com/in/nqueralt/) |
 | Orion Buske | PhenoTips | Canada | [LinkedIn](https://www.linkedin.com/in/orion-buske/) |
-| Pavel Nikonorov | GENXT LTD (GENXT) | UK | [LinkedIn](https://www.linkedin.com/in/pavelnikonorov/) | 
+| - <s>Pavel Nikonorov</s> | - <s>GENXT LTD (GENXT)</s> | - <s>UK</s> | - <s>[LinkedIn](https://www.linkedin.com/in/pavelnikonorov/)</s> | 
 | Pengyu Zhang | Xi'an Jiaotong University | China |  |
 | Pitiporn Noisagul | Center of Multidisciplinary Technology for Advanced Medicine (CMUTEAM) | Thailand | [LinkedIn](https://www.linkedin.com/in/pitiporn-noisagul-b55280324) |
 | Priscilla Joanne | University of Tokyo | Japan | [LinkedIn](https://www.linkedin.com/in/priscilla-joanne-814521220) |
