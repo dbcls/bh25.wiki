@@ -22,6 +22,7 @@
 | Dorothy DeMore Ellis | RIKEN Center for Integrative Medical Sciences (RIKEN IMS) | Japan | [GitHub](https://github.com/ellisdoro) |
 | Eisuke Dohi | National Center of Neurology and Psychiatry | Japan | [LinkedIn](https://www.linkedin.com/in/dohi-eisuke-5873a183?originalSubdomain=jp) |
 | Erick Antezana | United Nations - International Computing Center (UNICC) | Spain | [LinkedIn](https://es.linkedin.com/in/erickantezana) |
+| Eric Gordon Prud'hommeaux | Janeiro Digital | France |  |
 | Evan Bolton | National Center for Biotechnology Information (NCBI) | USA | [LinkedIn](https://www.linkedin.com/in/pubchem) |
 | Gos Micklem | University of Cambridge, UK/DBCLS | Japan | [LinkedIn](https://www.linkedin.com/in/gosmicklem) |
 | Haruma Abe | Tokyo City University | Japan |   |
@@ -72,11 +73,12 @@
 | Ryo Nozu | Hiroshima University | Japan | [researchmap](https://researchmap.jp/rnz22?lang=en) |
 | Salvatore Cosentino | Center for Cancer Immunotherapy and Immunology | Japan | [LinkedIn](https://www.linkedin.com/in/salvatorecosentino81) |
 | Satoshi Onoda | YOHAK | Japan |[Github](https://github.com/satstnka) |
-| Satoshi Tanaka | Trans-IT | Japan | [Github](https://github.com/satstnka) |
+| Satoshi Tanaka | Trans-IT | Japan | [Github](https://github.com/satstnka) | [LinkedIn](https://www.linkedin.com/in/ogishima/) |
 | Shin-ichiro Tago | Fujitsu Limited (Fujitsu) | Japan | [LinkedIn](https://www.linkedin.com/in/真一郎-多湖-b3a431279) |
 | Shoichiro Takahashi | Trinet Corporation | Japan | [LinkedIn](https://www.linkedin.com/in/shoichiro-takahashi-955954174/) |
 | Shuhua Xu | Fudan University, Shanghai | China | [LinkedIn](https://www.linkedin.com/in/xu-shuhua-7260a636/) |
 | Shuto Machida | Kyushu University | Japan |  |
+| Soichi Ogishima | Tohoku University | Japan | 
 | Sora Yonezawa | Hiroshima University | Japan | [LinkedIn](https://www.linkedin.com/in/sora-yonezawa-117752197/) |
 | Takatomo Fujisawa | Bioinformation and DDBJ Center (DDBJ) | Japan | [GitHub](https://github.com/tfuji/) |
 | Takeru Nakazato | National Institute of Technology and Evaluation (NITE) | Japan | [LinkedIn](https://www.linkedin.com/in/takeru-nakazato-79b60019/) |
