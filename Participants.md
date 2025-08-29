@@ -44,6 +44,7 @@
 | Manabu Ishii | Genome Analytics Japan Inc. | Japan | [LinkedIn](https://www.linkedin.com/in/manabu-ishii-022834153/) |
 | Mark Streer | SciBite (Elsevier, Ltd.), Cambridge | UK | [LinkedIn](https://www.linkedin.com/in/markstreer/) |
 | Masaaki Matsubara | The Noguchi Institute | Japan | [GitHub](https://gitlab.com/glycoinfo/molwurcs) |
+| Masaki Suimye Morioka | Database Center for Life Science (DBCLS) | Japan | [GitHub](https://github.com/suimye) |
 | Masao Nagasaki | Kyushu University (KU) | Japan |[WWW](https://nagasakilab.csml.org/en/) |
 | Maxat Kulmanov | King Abdullah University of Science and Technology (KAUST) | Saudi Arabia | [LinkedIn](https://www.linkedin.com/in/coolmaksat/) |
 | Mayumi Kamada | Kitasato University | Japan |  |
@@ -51,8 +52,8 @@
 | Miguel Mazumder | Glycan and Life Systems Integration Center (GaLSIC), Soka University | Japan | [LinkedIn](https://www.linkedin.com/in/miguel-mazumder-0837621a8/) | Kyushu University (KU) | Japan | https://researchmap.jp/m.nagasaki?lang=en
 | Mohammed Shafiul Mustak Banglapura | Mangalore University | INDIA | [LinkedIn](https://www.linkedin.com/in/mustak-ms-84730b7b/) |
 | Naohisa Goto | RIMD, The University of Osaka | Japan | [LinkedIn](https://www.linkedin.com/in/ngoto/) |
-| Naoya Yoshikuwa | Database Center for Life Science (DBCLS) | Japan |  |
 | Naoya Oec | Dogrun Inc | Japan |  |
+| Naoya Yoshikuwa | Database Center for Life Science (DBCLS) | Japan |  |
 | Nattawet Sriwichai | Center of Multidisciplinary Technology for Advanced Medicine (CMUTEAM) | Thailand | [LinkedIn](https://www.linkedin.com/in/nattawet-sri) |
 | Nishad Thalhath | RIKEN, IMS | Japan |  |
 | Nobutaka Mitsuhashi | Database Center for Life Science (DBCLS) | Japan |  |
@@ -77,6 +78,7 @@
 | Shuhua Xu | Fudan University, Shanghai | China | [LinkedIn](https://www.linkedin.com/in/xu-shuhua-7260a636/) |
 | Shuto Machida | Kyushu University | Japan |  |
 | Sora Yonezawa | Hiroshima University | Japan | [LinkedIn](https://www.linkedin.com/in/sora-yonezawa-117752197/) |
+| Takatomo Fujisawa | Bioinformation and DDBJ Center (DDBJ) | Japan | [GitHub](https://github.com/tfuji/) |
 | Takeru Nakazato | National Institute of Technology and Evaluation (NITE) | Japan | [LinkedIn](https://www.linkedin.com/in/takeru-nakazato-79b60019/) |
 | Tatsuya Kushida | RIKEN BioResource Research Center (RIKEN BRC) | Japan | [LinkedIn](https://www.linkedin.com/in/tatsuya-kushida-482835184/) |
 | Teppei Okazaki | Tokyo City University | Japan |  |
@@ -90,7 +92,7 @@
 | Yuka Tateisi | Department of NBDC Program, JST (NBDC) | Japan |  |
 | Yukiko Noda | PENQE Inc. | Japan |  |
 | - <s>Yuto Kunito</s> | - <s>Hiroshima University</s> | - <s>Japan</s> |  |
-| Zeynep Bilge Savaseri | ETH Zürich | Switzerland | [LinkedIn](https://www.linkedin.com/in/zeynep-savaseri-9653b92aa/) |
+| - <s>Zeynep Bilge Savaseri</s> | - <s>ETH Zürich</s> | - <s>Switzerland</s> | -<s>[LinkedIn](https://www.linkedin.com/in/zeynep-savaseri-9653b92aa/)</s> |
 | Zixuan Li | Xi'an Jiaotong University | China |  |
 | **Organizers** |-------------|---------|---------|
 | Hirokazu Chiba | Database Center for Life Science (DBCLS) | Japan | |
