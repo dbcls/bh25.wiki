@@ -71,8 +71,8 @@
 | Ryo Mameda | Hiroshima University | Japan |  |
 | Ryo Nozu | Hiroshima University | Japan | [researchmap](https://researchmap.jp/rnz22?lang=en) |
 | Salvatore Cosentino | Center for Cancer Immunotherapy and Immunology | Japan | [LinkedIn](https://www.linkedin.com/in/salvatorecosentino81) |
-| Satoshi Tanaka | Trans-IT | Japan | [Github](https://github.com/satstnka) |
 | Satoshi Onoda | YOHAK | Japan |[Github](https://github.com/satstnka) |
+| Satoshi Tanaka | Trans-IT | Japan | [Github](https://github.com/satstnka) |
 | Shin-ichiro Tago | Fujitsu Limited (Fujitsu) | Japan | [LinkedIn](https://www.linkedin.com/in/真一郎-多湖-b3a431279) |
 | Shoichiro Takahashi | Trinet Corporation | Japan | [LinkedIn](https://www.linkedin.com/in/shoichiro-takahashi-955954174/) |
 | Shuhua Xu | Fudan University, Shanghai | China | [LinkedIn](https://www.linkedin.com/in/xu-shuhua-7260a636/) |
