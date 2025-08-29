@@ -39,7 +39,7 @@
 | Kazutoyo Osoegawa | Stanford Blood Center | USA | [LinkedIn](https://www.linkedin.com/in/kazuosoegawa/) |
 | Kotaro Uchida | Hiroshima University | Japan | [GitHub](https://github.com/uchida470) |
 | Kozo Nishida | RIKEN Center for Biosystems Dynamics Research (BDR) | Japan | [LinkedIn](https://www.linkedin.com/in/kozonishida/) |
-| <s>Kyosuke Yoshikuni</s> | - <s>Hiroshima University</s> | - <s>Japan</s> |  |
+| <s>Kyosuke Yoshikuni</s> | <s>Hiroshima University</s> | <s>Japan</s> |  |
 | Lucas Feriau | PENQE Inc. | Japan |  |
 | Manabu Ishii | Genome Analytics Japan Inc. | Japan | [LinkedIn](https://www.linkedin.com/in/manabu-ishii-022834153/) |
 | Mark Streer | SciBite (Elsevier, Ltd.), Cambridge | UK | [LinkedIn](https://www.linkedin.com/in/markstreer/) |
@@ -59,7 +59,7 @@
 | Nobutaka Mitsuhashi | Database Center for Life Science (DBCLS) | Japan |  |
 | Núria Queralt Rosinach | Leiden University Medical Center (LUMC) | Netherlands | [LinkedIn](https://www.linkedin.com/in/nqueralt/) |
 | Orion Buske | PhenoTips | Canada | [LinkedIn](https://www.linkedin.com/in/orion-buske/) |
-| <s>Pavel Nikonorov</s> | - <s>GENXT LTD (GENXT)</s> | - <s>UK</s> | - <s>[LinkedIn](https://www.linkedin.com/in/pavelnikonorov/)</s> | 
+| <s>Pavel Nikonorov</s> | <s>GENXT LTD (GENXT)</s> | <s>UK</s> | <s>[LinkedIn](https://www.linkedin.com/in/pavelnikonorov/)</s> | 
 | Pengyu Zhang | Xi'an Jiaotong University | China |  |
 | Pitiporn Noisagul | Center of Multidisciplinary Technology for Advanced Medicine (CMUTEAM) | Thailand | [LinkedIn](https://www.linkedin.com/in/pitiporn-noisagul-b55280324) |
 | Priscilla Joanne | University of Tokyo | Japan | [LinkedIn](https://www.linkedin.com/in/priscilla-joanne-814521220) |
@@ -91,8 +91,8 @@
 | Yuichiro Hara | Kitasato University School of Frontier Engineering | Japan |  |
 | Yuka Tateisi | Department of NBDC Program, JST (NBDC) | Japan |  |
 | Yukiko Noda | PENQE Inc. | Japan |  |
-| <s>Yuto Kunito</s> | - <s>Hiroshima University</s> | - <s>Japan</s> |  |
-| <s>Zeynep Bilge Savaseri</s> | - <s>ETH Zürich</s> | - <s>Switzerland</s> | -<s>[LinkedIn](https://www.linkedin.com/in/zeynep-savaseri-9653b92aa/)</s> |
+| <s>Yuto Kunito</s> | <s>Hiroshima University</s> | <s>Japan</s> |  |
+| <s>Zeynep Bilge Savaseri</s> | <s>ETH Zürich</s> | <s>Switzerland</s> | <s>[LinkedIn](https://www.linkedin.com/in/zeynep-savaseri-9653b92aa/)</s> |
 | Zixuan Li | Xi'an Jiaotong University | China |  |
 | **Organizers** |-------------|---------|---------|
 | Hirokazu Chiba | Database Center for Life Science (DBCLS) | Japan | |
