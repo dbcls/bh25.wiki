@@ -7,7 +7,7 @@
       - Introduction and selected talks (details to be confirmed)  
     - 16:00 Depart for the BioHackathon venue by chartered bus  
     - Arrive at [VISON](https://vison.jp/) around 18:00  
-    - 19:30 Dinner
+    - 19:30 Dinner @restaurant
 
 - **Monday, 15th September**  
   - **Hackathon**  
@@ -16,8 +16,8 @@
     - 12:00–13:30 Lunch *(on your own)*  
     - 13:30-13:40 Group photo
     - 13:40–17:30 Hackathon session  
-    - 17:30–19:30 Dinner
-    - 19:30-21:00 Official networking event@event dorm
+    - 17:30–19:30 Dinner @restaurant
+    - 19:30-21:00 Official networking event @event dorm
 
 - **Tueseday, 16th – Thursday, 18th September**  
   - **Hackathon**  
@@ -25,7 +25,7 @@
     - 09:00–12:00 Hackathon session  
     - 12:00–13:00 Lunch *(on your own)*  
     - 13:00–17:30 Hackathon session  
-    - 17:30–19:30 Dinner
+    - 17:30–19:30 Dinner @restaurant
 
 - **Friday, 19th September**  
   - **Hackathon and Writethon**  
@@ -33,7 +33,7 @@
     - 09:00–12:00 Hackathon session  
     - 12:00–13:00 Lunch *(on your own)*  
     - 13:00–17:30 Writethon session  
-    - 17:30–19:30 Dinner 
+    - 17:30–19:30 Dinner @event dorm
 
 - **Saturday, 20th September**  
   - **Final Wrap-up & Departure**  
