@@ -9,7 +9,17 @@
     - Arrive at [VISON](https://vison.jp/) around 18:00  
     - 19:30 Dinner
 
-- **Monday, 15th – Thursday, 18th September**  
+- **Monday, 15th September**  
+  - **Hackathon**  
+    - 07:30–09:00 Breakfast *(on your own)*  
+    - 09:00–12:00 Hackathon session  
+    - 12:00–13:30 Lunch *(on your own)*  
+    - 13:30-13:40 Group photo
+    - 13:40–17:30 Hackathon session  
+    - 17:30–19:30 Dinner
+    - 19:30-21:00 Official networking event@event dorm
+
+- **Tueseday, 16th – Thursday, 18th September**  
   - **Hackathon**  
     - 07:30–09:00 Breakfast *(on your own)*  
     - 09:00–12:00 Hackathon session  
