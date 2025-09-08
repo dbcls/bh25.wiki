@@ -11,13 +11,13 @@
 
 - **Monday, 15th September**  
   - **Hackathon**  
-    - 07:30–09:00 Breakfast *(on your own)*  
-    - 09:00–12:00 Hackathon session  
-    - 12:00–13:30 Lunch *(on your own)*  
-    - 13:30-13:40 Group photo
-    - 13:40–17:30 Hackathon session  
-    - 17:30–19:30 Dinner @restaurant
-    - 19:30-21:00 Official networking event @event dorm
+　　- 07:30–09:00 Breakfast *(on your own)*
+    - 09:00–12:00 Hackathon Session
+    - 12:00–13:30 Lunch *(on your own)*
+    - 13:30–13:40 Group Photo
+    - 13:40–17:30 Hackathon Session
+    - 17:30–19:30 Dinner at Restaurant
+    - 19:30–21:00 Official Networking Event at Event Dorm
 
 - **Tueseday, 16th – Thursday, 18th September**  
   - **Hackathon**  
@@ -25,7 +25,7 @@
     - 09:00–12:00 Hackathon session  
     - 12:00–13:00 Lunch *(on your own)*  
     - 13:00–17:30 Hackathon session  
-    - 17:30–19:30 Dinner @restaurant
+    - 17:30–19:30 Dinner at Restaurant
 
 - **Friday, 19th September**  
   - **Hackathon and Writethon**  
@@ -33,7 +33,7 @@
     - 09:00–12:00 Hackathon session  
     - 12:00–13:00 Lunch *(on your own)*  
     - 13:00–17:30 Writethon session  
-    - 17:30–19:30 Dinner @event dorm
+    - 17:30–19:30 Dinner at Event Dorm
 
 - **Saturday, 20th September**  
   - **Final Wrap-up & Departure**  
