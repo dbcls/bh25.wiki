@@ -4,7 +4,7 @@
   - **Opening Workshop at [WINC AICHI](https://www.winc-aichi.jp/en/)** 1001 conference room / 10F
     - 12:30 Registration opens  
     - 13:00–15:00 Warm-up session  
-      - Introduction and selected talks (details to be confirmed)  
+      - Introduction (details to be confirmed)  
     - 16:00 Depart for the BioHackathon venue by chartered bus  
     - Arrive at [VISON](https://vison.jp/) around 18:00  
     - 19:30 Dinner @restaurant
