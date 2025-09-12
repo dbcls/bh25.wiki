@@ -16,8 +16,8 @@
     - 12:00–13:30 Lunch *(on your own)*
     - 13:30–13:40 Group Photo
     - 13:40–17:30 Hackathon Session
-    - 17:30–19:30 Dinner at Restaurant
-    - 19:30–21:00 Networking Event at Event Dome
+    - 17:30–19:30 Dinner @Restaurant
+    - 19:30–21:00 Networking Event @Event Dome
 
 - **Tueseday, 16th – Thursday, 18th September**  
   - **Hackathon**  
@@ -25,7 +25,7 @@
     - 09:00–12:00 Hackathon session  
     - 12:00–13:00 Lunch *(on your own)*  
     - 13:00–17:30 Hackathon session  
-    - 17:30–19:30 Dinner at Restaurant
+    - 17:30–19:30 Dinner @Restaurant
 
 - **Friday, 19th September**  
   - **Hackathon and Writethon**  
@@ -33,7 +33,7 @@
     - 09:00–12:00 Hackathon session  
     - 12:00–13:00 Lunch *(on your own)*  
     - 13:00–18:00 Writethon session  
-    - 18:00–20:00 Dinner at Event Dome
+    - 18:00–20:00 Dinner @Event Dome
 
 - **Saturday, 20th September**  
   - **Final Wrap-up & Departure**  
