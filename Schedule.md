@@ -12,10 +12,10 @@
 - **Monday, 15th September**  
   - **Hackathon**  
     - 07:30–09:00 Breakfast *(on your own)*
-    - 09:00–12:00 Hackathon Session
+    - 09:00–11:50 Hackathon Session
+    - 11:50-12:00 Group Photo
     - 12:00–13:30 Lunch *(on your own)*
-    - 13:30–13:40 Group Photo
-    - 13:40–17:30 Hackathon Session
+    - 13:30–17:30 Hackathon Session
     - 17:30–19:30 Dinner @Restaurant
     - 19:30–21:00 Networking Event @Event Dome
 
