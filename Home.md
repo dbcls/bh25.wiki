@@ -1,3 +1,7 @@
+
+![_DSC2226](https://github.com/user-attachments/assets/6850bc4a-1e8e-4129-922c-98979f8a5dd7)
+
+
 Welcome to the bh25 wiki!
 
 The 15th DBCLS BioHackathon
