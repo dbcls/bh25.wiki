@@ -18,6 +18,7 @@ The 15th DBCLS BioHackathon
 * [DBCLS services](https://docs.google.com/presentation/d/1XXgTzYNf6Cf8LnAVWGV-rkLfcWbIU2KeUgMV9sNta-A/edit?usp=sharing)
 * [Self-introduction](https://docs.google.com/presentation/d/1Joe2D-U-dwSEPxyk8DYriVU-cA6coMAGESpFejyjLVE/edit?usp=sharing)
 * [Hacking groups](https://docs.google.com/presentation/d/1CGPeOU-mm8Qi8sImAgJHYQb3wGg29cAHyifPx750kYY/edit?usp=sharing)
+* [Wrap up](https://docs.google.com/presentation/d/1-QxWi788WF1zZ9P6rVesPdg0yW9upRuBCq5Ufnpp-Dk/edit?usp=sharing)
 
 ## Photos
 
