@@ -1,1 +1,2 @@
-[to be discussed here](https://docs.google.com/presentation/d/1CGPeOU-mm8Qi8sImAgJHYQb3wGg29cAHyifPx750kYY/edit?slide=id.g38a626af079_0_64#slide=id.g38a626af079_0_64)
+* [Hacking groups](https://docs.google.com/presentation/d/1CGPeOU-mm8Qi8sImAgJHYQb3wGg29cAHyifPx750kYY/edit?usp=sharing)
+* [Final wrap-up](https://docs.google.com/presentation/d/1-QxWi788WF1zZ9P6rVesPdg0yW9upRuBCq5Ufnpp-Dk/edit?usp=sharing)
