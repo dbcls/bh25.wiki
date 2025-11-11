@@ -42,7 +42,7 @@
     - 09:00–12:00 Wrap-up session  
     - **Departure options:**  
       - **Option A:**  
-        - 12:30 Depart from the venue by chartered bus  
+        - 12:30 Depart from the venue by chartered bus (2 buses)  
         - Stopover at the [Okage Yokocho](https://okageyokocho.com/main/en_okage/) for lunch and the [Ise Grand Shrine](https://www.isejingu.or.jp/en/) for sightseeing (~2.5 hours)  
         - 15:30 Depart for Nagoya Station  
         - Arrive at the Nagoya station around 17:30  
