@@ -34,7 +34,7 @@
     - 09:00–12:00 Hackathon
     - 12:00–13:00 Lunch *(on your own)*  
     - 13:00–18:00 Writethon
-    - 18:00 Dinner ＆ Super Liquorthon at the event dome
+    - 18:00- Dinner ＆ Super Liquorthon at the event dome
 
 - **Saturday, 20th September**  
   - **Final Wrap-up & Departure**  
