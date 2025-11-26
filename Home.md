@@ -23,8 +23,8 @@ The 15th DBCLS BioHackathon
 ## Photos & more
 
 * [Photo album](https://photos.app.goo.gl/xQhFhhYu3iwuv9o88) (please feel free to add your photos:)
-* [BioHackathon anthem](https://drive.google.com/file/d/1lojBqB1vD94t7X_Y6TfURwvzGfJxN3pT/view?usp=drive_link) ([lyrics](https://docs.google.com/document/d/1lpljLd36wz3gHkT0c5mQMNGmb2yPVRJHPhS8KFc64ig/edit?usp=sharing))
-* [BioHackathon promotion video](https://drive.google.com/file/d/1tx-_cqcQut63ldDhEBQo4mAznop06SRD/view?usp=sharing)
+* [BioHackathon anthem](https://drive.google.com/file/d/1lojBqB1vD94t7X_Y6TfURwvzGfJxN3pT/view?usp=drive_link) ([lyrics](https://docs.google.com/document/d/1lpljLd36wz3gHkT0c5mQMNGmb2yPVRJHPhS8KFc64ig/edit?usp=sharing), [ElevenMusic](https://elevenlabs.io/music/songs/rDao1sdnLkM7pcoNcRd3))
+* [BioHackathon promotion video](https://drive.google.com/file/d/1tx-_cqcQut63ldDhEBQo4mAznop06SRD/view?usp=sharing) ([YouTube](https://youtu.be/QAVQgP-I74Y?si=Y3oCztiqIPHLWrXK))
 
 
 
